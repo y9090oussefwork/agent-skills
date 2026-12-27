@@ -14,6 +14,16 @@ LIBRARY = ROOT / "skills"
 
 
 class Library(unittest.TestCase):
+    def test_ci_configuration(self):
+        workflow = ROOT / ".github/workflows/validate.yml"
+        data = yaml.safe_load(workflow.read_text(encoding="utf-8"))
+        self.assertIn("push", data["on"])
+        self.assertIn("pull_request", data["on"])
+        self.assertEqual(data["permissions"], {"contents": "read"})
+        for step in data["jobs"]["validate"]["steps"]:
+            if "uses" in step:
+                self.assertRegex(step["uses"], r"@[0-9a-f]{40}$")
+
     def test_discovery_and_yaml(self):
         catalog = install.discover(LIBRARY)
         self.assertEqual(set(LIBRARY.rglob("SKILL.md")), {p / "SKILL.md" for p in catalog.values()})

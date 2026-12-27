@@ -1,0 +1,4 @@
+interface:
+  display_name: "Premium Brand Studio"
+  short_description: "Build distinctive brand identities and ready-to-use assets"
+  default_prompt: "Use $premium-brand-studio to collect my brand brief and design the exact number of complete identities I request."

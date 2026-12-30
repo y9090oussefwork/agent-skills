@@ -2,7 +2,7 @@
 
 [English overview](../README.md) · [نظرة عامة بالعربي](../README.ar.md) · [Skill catalog](../skills/)
 
-Choose one method for a given skill and scope. Review the [instructions](../skills/premium-brand-studio/SKILL.md), scripts and source before installing. Use a private workspace for completed briefs. Install in the environment where the agent actually runs.
+Choose one method for a given skill and scope. Review the instructions for [Premium Brand Studio](../skills/premium-brand-studio/SKILL.md) or [Reels Strategy](../skills/reels-strategy/SKILL.md), any scripts and the source before installing. Use a private workspace for briefs and campaign work. Install in the environment where the agent actually runs.
 
 ## From GitHub
 
@@ -70,6 +70,12 @@ Here `~` means the user home folder. The shared location works for both Codex an
 2. In Codex, type `$premium-brand-studio`. In Claude Code or Antigravity, type `/premium-brand-studio`. If slash commands are unavailable, mention the skill by name and ask for the brief.
 3. Try “Interview me for a new identity. Ask only the first round.” Expect a short interview about the organization, purpose, existing assets and number of directions. A complete approved brief can skip these questions.
 4. If discovery fails, check the running agent's actual home, project root and enabled skills. The [standalone file](../standalone/premium-brand-studio.md) is for manual use only. It has no bundled scripts or templates.
+
+## Verify Reels Strategy
+
+Select `--skill reels-strategy` for a named install. Start a new session in the destination and use `$reels-strategy` in Codex or `/reels-strategy` in Claude Code or Antigravity. The [standalone Arabic guide](../standalone/reels-strategy.md) also works without an installer.
+
+Try “My 30-second clip averaged 18 seconds and got 40 shares on 4,000 accounts reached. Interpret the results only.” Expect 60% relative watch time, 10 shares per 1,000 reached, and no inferred completion or sales count. For a shoot, try the examples in the [catalog](../README.md). Check that both the dialogue and the caption respect the actual offer. No analytics connection, publisher or extra dependency is required. Current source checks need web access.
 
 ## Update or uninstall
 

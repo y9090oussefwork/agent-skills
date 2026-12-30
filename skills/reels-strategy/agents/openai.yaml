@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reels Strategy"
+  short_description: "Plan hooks, retention, useful CTAs and short video scripts"
+  default_prompt: "Use $reels-strategy to plan an educational Reel with a visual hook, a useful payoff and one measurable next step."

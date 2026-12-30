@@ -11,6 +11,18 @@ A collection of independent [Agent Skills](https://agentskills.io/specification)
 | Skill | What you can do | Languages |
 | --- | --- | --- |
 | [Premium Brand Studio](skills/premium-brand-studio/SKILL.md) | Interview a client, research a sector, develop the requested number of distinct identities, and prepare a guide, launch assets and a responsive website concept. | English · العربية |
+| [Reels Strategy](skills/reels-strategy/SKILL.md) | Research short video strategy, choose useful topics, write shootable scripts, and evaluate retention, sharing and inquiries. | English · العربية |
+
+**Reels Strategy** supports Instagram and Facebook Reels, TikTok and YouTube Shorts. Ask for a single stage or a complete campaign. It separates [platform evidence](skills/reels-strategy/references/evidence.md) from [creative choices](skills/reels-strategy/references/craft.md) and [experiments](skills/reels-strategy/references/measurement.md). An [Arabic standalone guide](standalone/reels-strategy.md) works in a chat without installation.
+
+```text
+$reels-strategy Plan a 20-second hands-only Reel for a trouser alterations shop.
+Help customers remember what to bring. We have no customer footage or booking link.
+```
+
+Expect a filmable demonstration and one relevant next step. To install it alone, use `--skill reels-strategy` in the commands below.
+
+### Premium Brand Studio
 
 **Start with a brief.** Bring existing notes or fill in the [Arabic brief](skills/premium-brand-studio/assets/brief-ar.md). The interview adapts to the organization. A public initiative might need a service directory, a consultancy a booking journey. Ask for a specific number of complete directions or separate early sketches from final work.
 

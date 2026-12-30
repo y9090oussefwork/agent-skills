@@ -24,3 +24,22 @@ Tests use [PyYAML 6.0.3](https://github.com/yaml/pyyaml/tree/6.0.3) ([MIT](https
 - One separate, simulated Arabic interview for an adult literacy initiative stayed within the requested first round. It retained the requested two directions and asked about access to classes. This checks instruction following only. No live clients, design outputs or paid media tools were involved.
 - Anonymous GitHub discovery returned one skill. Named and wildcard CLI installs matched all 14 source files byte for byte in temporary projects. The OpenAI installer fetched the skill separately and all seven utility tests passed against that copy.
 - For each published revision check the [CI runs](https://github.com/y9090oussefwork/agent-skills/actions/workflows/validate.yml) and test a clean GitHub install in a disposable project before recommending it.
+
+## Short video editorial research · 2026-12-30
+
+The library already handles bilingual discovery, local references and offline installation. Keep them unchanged. The brief calls for an independent, evidence-led strategy that also works without a script request. Reviewed these public text resources before authoring. None supplies a self-contained workflow for a research-only request, Arabic spoken and visual direction, and a comparable one-action measurement plan with source and attribution limits.
+
+| Source at review | What it helps with | Fit, costs and upkeep |
+| --- | --- | --- |
+| [Arabic TikTok scripts](https://github.com/AmjadShakhshir/awesome-claude-arabic/blob/11fe6efd2feee7ef13cec00604ec4e14ac93f14f/skills/tiktok-viral-scripts.md) and [CC0](https://github.com/AmjadShakhshir/awesome-claude-arabic/blob/11fe6efd2feee7ef13cec00604ec4e14ac93f14f/LICENSE) | Arabic starting prompt and shooting cues save initial outlining. | Site markup and fixed idea counts would require repackaging. No account-specific measurement procedure. |
+| [Viral Reel Playbook](https://github.com/s77sh/viral-reel-playbook/blob/9f67857d5939b5b9c704e1b077698155c6a2d360/SKILL.md) and [MIT](https://github.com/s77sh/viral-reel-playbook/blob/9f67857d5939b5b9c704e1b077698155c6a2d360/LICENSE) | Creator examples help illustrate retention choices. | Creator heuristics need evidence checks, localized examples and a separate measurement method. |
+| [Short-form Video Script](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/short-form-video-script/SKILL.md) and [MIT](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE) | A detailed production outline saves formatting work. | Routes to companion skills and a publishing service. Standalone use would require replacing those assumptions and checking numerical claims. |
+
+These texts can be consulted without a paid service. MIT permits commercial reuse, modification and distribution with the required notices. CC0 allows broad reuse subject to its terms. No external template, dependency, customer content or publishing client is included. The new guidance is original. Refresh the [source review](../skills/reels-strategy/references/evidence.md) against first-party pages when platforms change. Test localized examples and link destinations again before distribution.
+
+## Reels Strategy verification on Windows
+
+- The original library already supported multiple skills. No installer, existing skill, external service or access change was required. With two entries, the offline installer requires a named selection or an explicit batch.
+- The metadata validator and 21 library tests passed with Python 3.12. A clean named installation matched all seven files in both target directories. A repeat refused replacement and preserved both copies. Codex CLI 0.153.4 discovered one enabled project entry in an isolated home. Native Claude Code and Antigravity sessions were not tested for this addition.
+- Simulated editorial checks used two fictional requests and one repeat. The first produced a 20-second face-free demonstration for a clothing alterations shop but its caption implied an unverified shop procedure. The revised instructions extend offer verification to captions and end cards. A repeat kept the demonstration in the viewer's hands and the same save action.
+- A metrics-only request returned 60% relative viewing time for 18 seconds of a 30-second video, 10 shares and 3 saves per 1,000 accounts reached. Completion and message attribution stayed unknown. These are instruction checks. There was no publication or measurement of actual audience behavior.

@@ -22,6 +22,8 @@ Help customers remember what to bring. We have no customer footage or booking li
 
 Expect a filmable demonstration and one relevant next step. To install it alone, use `--skill reels-strategy` in the commands below.
 
+For a [resource viewers can use](skills/reels-strategy/references/resources.md), try “Show what to test when a camera permission is denied. Include a paste-ready prompt, a save cue and a reason to follow. Private replies are unavailable.” Expect the full answer on screen and the prompt in an accessible caption.
+
 ### Premium Brand Studio
 
 **Start with a brief.** Bring existing notes or fill in the [Arabic brief](skills/premium-brand-studio/assets/brief-ar.md). The interview adapts to the organization. A public initiative might need a service directory, a consultancy a booking journey. Ask for a specific number of complete directions or separate early sketches from final work.

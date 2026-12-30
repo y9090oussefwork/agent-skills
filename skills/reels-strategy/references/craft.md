@@ -42,6 +42,8 @@ Adapt the situation. If the voice asks “which?”, show both choices. If it sa
 
 Each cut should introduce evidence, a consequence or a decision. Zoom to the control before tapping it. Keep taps and outcomes in the same sequence. Replace a pause with a real question the viewer now has. «طب لو هو فاتح من الحساب الصح؟» earns attention only if the next shot checks a different cause. Avoid «استنى المفاجأة» and unrelated motion. Return to the opening frame only if the viewer can now interpret it differently.
 
+For a multi-step explanation, let viewers see the structure fill in. Open a concrete question, answer part of it, let that result raise a sharper question, and close both with visible proof. A short visual challenge can do the same work with no narration. Keep each beat only if it changes the viewer's next decision.
+
 ## Earn the action
 
 | Primary goal | Give the viewer a reason | Natural line to adapt | Evaluate |
@@ -51,10 +53,11 @@ Each cut should introduce evidence, a consequence or a decision. Zoom to the con
 | Send or share | Solve something for a specific teammate, buyer or friend. | «ابعت التجربة دي للي بيراجع النسخة معاك قبل التسليم.» | Sends or shares per comparable base. Keep their labels distinct. |
 | Save | Supply a checklist, decision rule, setting or copyable text for a future moment. | «احفظ الخطوات دي لوقت التسليم.» | Saves per reach or views, labeled. |
 | Comment | Ask for a diagnosis, example or trade-off, without requesting sensitive information. | «إيه أول خطوة بتتعطّل عندك، وإيه اللي بتشوفه ساعتها؟» | Distinct useful answers and recurring issues. |
+| Request a resource | Preview a usable extra that saves work. Check the [resource and delivery](resources.md) before promising a reply. | With a confirmed route, «لو محتاج البرومبت كامل، اكتب “أداء” وهبعته لك في الخاص.» | Unique valid requests, fulfilled requests and signs of use. |
 | Follow | Pay off this clip and preview a specific next problem the series can deliver. | «المرة الجاية هنجرب نفس الشاشة بخط كبير. تابع السلسلة لو بتجهّز للإطلاق.» | Attributed follows per reach, or account trends labeled as such. |
 | Qualified inquiry | Show a sample deliverable or eligibility condition and reduce the work needed to start. | «لو النسخة جاهزة وعايز مراجعة من برّه فريقك، شوف نموذج التقرير في رابط الحساب.» | Attributable qualified inquiries and orders, with the source of attribution. |
 
-When the goal is saves or shares, keep the brand in the demonstration or a subtle credit. When the goal is inquiries, make the last step a specific destination that exists. Avoid saying “link in bio” until verified. Do not promise a download, personal reply or automated message unless that handoff exists. Align the caption, end frame and pinned comment with the same action. Do not ask for a like, comment, share and follow together.
+When the goal is saves or shares, keep the brand in the demonstration or a subtle credit. When the goal is inquiries, make the last step a specific destination that exists. Verify any profile link. Give one action the spoken ending. Use a readable checklist as a save cue and a specific future demonstration as a reason to follow in the caption or next episode. Keep all placements consistent. Drop extra requests if they compete with the main action.
 
 ## Bridge from education to service
 

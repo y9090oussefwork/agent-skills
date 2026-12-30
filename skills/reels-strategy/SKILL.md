@@ -1,6 +1,6 @@
 ---
 name: reels-strategy
-description: "Research or design an organic short-video strategy, find audience-led topics, write or critique hooks, shot-by-shot scripts, retention, payoffs and calls to action, or diagnose results for Instagram and Facebook Reels, TikTok and YouTube Shorts. Use for educational and service-led short videos, including استراتيجية ريلز، هوك، أفكار وسيناريوهات، الاحتفاظ بالمشاهد، كومنت وشير وحفظ ومتابعة ودعوة لاتخاذ إجراء. For planning and writing, not publishing or rendering."
+description: "Research organic short videos, find audience-led topics, write and critique hooks, scripts, retention, payoffs, calls to action and useful resources requested in comments, or diagnose Instagram and Facebook Reels, TikTok and YouTube Shorts. Use for educational and service-led content including استراتيجية ريلز، هوك، أفكار وسيناريوهات، الاحتفاظ بالمشاهد، برومبت أو خطوات مقابل تعليق، شير وحفظ ومتابعة. Covers planning and writing only."
 ---
 
 # Reels Strategy
@@ -12,6 +12,8 @@ Work in the audience's language and dialect. Match the requested stage. If asked
 Identify one person in a specific situation, the decision they face, the useful result they can get **without buying**, the evidence we can show and the next action worth their time. For a brand, check its actual offer and destination. Check the caption and end card too. A suggested demonstration does not establish that the business performs that step for customers. If the offer is unknown, keep the video useful and put any optional sales line outside the publishable copy. Keep private briefs, account metrics and client work outside the installed skill.
 
 Choose the primary outcome per clip. A series can pursue multiple outcomes. Explain how the video earns each action before writing a request for it. Pick one primary measure and a guardrail, such as shares per reach alongside qualified questions. Never guarantee reach, acceptance or sales.
+
+For practical tutorials, consider what viewers would otherwise have to type, collect or build themselves. When a reusable aid helps, follow [resource requests and delivery](references/resources.md). Include the actual aid and a reply draft with a requested campaign or script. For research or ideas alone describe the aid and its readiness. Keep the full answer in the clip. Give saving, following and commenting distinct reasons and placements.
 
 ## Pick the requested work
 
